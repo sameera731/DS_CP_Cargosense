@@ -36,3 +36,9 @@ wheels/
 # OS metadata
 .DS_Store
 Thumbs.db
+
+# exclude old files
+/data/synthetic
+/data/processed/products.csv
+
+/notebooks/03_product_dataset.ipynb
