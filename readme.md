@@ -40,54 +40,16 @@ Analyzed the generated opportunities using demand, inventory, truck utilization,
 Feature engineering for baseline models. 
 
 ### Phase 9 — ML Models Training
-Train shortlisted ML models and record 4 sets of results.
 
-## Work Distribution
+1. **Random Forest (RF)**
+2. **XGBoost (XG)**
+3. **AdaBoost**
+4. **Naive Bayes**
 
-```
-Team A: Saloni + Vaidehi
-Team B: Sameera + Sanchita
+### Interactive Streamlit Dashboard
 
-Dataset hopping order (FOLDERS) : raw->schemas>processed
-
-Work Timeline:
-[ALL] Find raw datasets of products, inventory, trucks and dispatches - kaggle
-[TEAM-A] Clean them and process them
-[TEAM-A] Do eda on them and make final products.csv and nb3.
-[TEAM-B] Also do same and make nb4 and then make file simulated_operational_events.csv
-
-Now have to build ode dataset like what all ode uses. But this is not for models btw. A more refined version of this for models later. 
-
-[TEAM-B] Ode dataset made from various csvs from 3. And 4. And the helper. 
-[TEAM-B] Now do nb-7 eda on ode dataset - to check potential for feature eng for phase 8. If not good potential then work on dataset of ode more. If yes then hand off for phase 8. It was handed off.
-[TEAM-A] Phase 8- feature engineering - feature extraction, custom features etc and shortlisting for baseline models.
-[TEAM-B] Train Model M1 - to be done 
-[TEAM-A] Train Model M2  - to be done
-
-Team A+B= Work Number 1 : cause its easy just dataset searching
-Team A: Work Number 2,3,7
-Team B: Work Number 4,5,6
+**Model Comparison & Analytics:** Built an interactive Streamlit dashboard featuring performance metrics, evaluation charts, and side-by-side comparisons across all four models (Random Forest, XGBoost, AdaBoost, and Naive Bayes) to identify the optimal model for CargoSense's Opportunity Detection Engine.
 
 
-Files made :
-
-Team A:
-Dataset files: supply_chain_data_cleaned.csv , smart_logistics_dataset_cleaned.csv, products.csv, 
-
-Notebooks and Files:
-notebooks/ phase 3,8
-src->phase1,2,phase3,phase8 , phase 4 together
-
-Team: B 
-Dataset files: simulated_operational_events.csv , ode_opportunities.csv 
-
-Notebooks and Files:
-notebooks/phase 4,7
-src->phase 6,7 , phase 4 together
-
-Team A+B: 
-All 14 csvs of schemas folder. They were helper scvs made to preserve original structure and schema of all entities. 
-
-```
 
 
